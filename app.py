@@ -653,7 +653,7 @@ def build_diff_alignment_3d(Ga, Gb, coords, roi_names, show_shell=True):
 # BARRA LATERALE: CONTROLLI UNIFICATI
 # ==============================================================================
 st.sidebar.header("1. Cartella Dati CONN")
-default_path = os.path.join(os.path.expanduser("~"), "OneDrive", "Desktop", "conn_project02", "results", "firstlevel", "SBC_01")
+default_path = APP_DIR
 data_dir = st.sidebar.text_input("Percorso cartella SBC_01:", value=default_path)
 
 mat_files = sorted(glob.glob(os.path.join(data_dir, "resultsROI_Subject*.mat")))
